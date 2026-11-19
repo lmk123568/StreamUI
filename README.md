@@ -1,9 +1,8 @@
 <div align="center">
-  <img src="./frontend/assets/logo.svg" width="56px"/>
-  <h1>StreamUI</h1>
+  <img width="500" alt="logo_readme" src="https://github.com/user-attachments/assets/e4e6f65e-98ac-4007-8d60-a012af7cf6e1" />
 </div>
 
-### 这是什么
+## 这是什么
 
 6000 行代码实现一个极简轻量的视频流媒体管理平台
 
@@ -34,7 +33,7 @@
 
 💪 StreamUI 是 [ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit) 推荐项目之一，并成为 ZLMediaKit 内嵌 Web 管理页面技术参考，详情见：[ZLMediaKit的python技术演进规划](https://mp.weixin.qq.com/s/Iw2u_MhZLAD_8peGM5QHxw)
 
-### 30 秒跑起来
+## 30 秒跑起来
 
 环境需装好 Docker Compose
 
@@ -61,7 +60,7 @@ docker compose up -d
 
 更多选项深入研究请参考 ZLMediaKit 的 [配置](https://github.com/ZLMediaKit/ZLMediaKit/tree/master/conf)
 
-### 碎碎念
+## 碎碎念
 
 StreamUI 中 Stream 取自 [ZLMediaKit](https://github.com/ZLMediaKit/ZLMediaKit) 流概念，UI 取自 [Layui](https://github.com/layui/layui)。
 
@@ -99,6 +98,6 @@ UI 设计上，以蓝绿色（`#16baaa`）为主色调，秉持 “简洁、易�
 
 你可以根据自己的需求，搭配 AI 在 StreamUI 的基础上添加新的功能或修改现有功能（如添加 ONVIF、GB28181 设备的识别、流接入、云台控制等）
 
-### License
+## License
 
 [MIT](./LICENSE)
