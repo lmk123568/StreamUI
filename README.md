@@ -2,12 +2,12 @@
   <img src="./frontend/assets/logo.svg" width="56px"/>
   <h1>StreamUI</h1>
 </div>
+
 ### 这是什么
 
 6000 行代码实现一个极简轻量的视频流媒体管理平台
 
 功能：
-
 
 - 支持 RTSP/RTMP/HLS(HTTP) 等源地址拉流接入、观看、持久化保存
 - 支持 RTSP/RTMP/RTP 等协议的推流接入、观看
@@ -16,7 +16,6 @@
 - 支持接入流本地录制、回放、下载、自动清理等功能
 
 截图：
-
 
 <table>
     <tr>
@@ -28,6 +27,7 @@
         <td ><center><img src="assets/video-wall.png" >分屏播放</center></td>
     </tr>
 </table>
+
 🤔 StreamUI 重在流管理，暂不支持 ONVIF、GB28181 设备的识别、流接入、云台控制，这些功能请参考 [wvp-GB28181-pro](https://github.com/648540858/wvp-GB28181-pro)
 
 👨‍🏫 StreamUI 是《流媒体开发入门》参考项目，帮助学生快速理解前端、后端与流媒体的协作方式
@@ -96,7 +96,6 @@ UI 设计上，以蓝绿色（`#16baaa`）为主色调，秉持 “简洁、易�
 <p style="margin: 10px 0px" align="center">
   <img src="assets/arch.png" alt="framework" style="width: 40%" />
 </p>
-
 
 你可以根据自己的需求，搭配 AI 在 StreamUI 的基础上添加新的功能或修改现有功能（如添加 ONVIF、GB28181 设备的识别、流接入、云台控制等）
 
